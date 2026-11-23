@@ -182,22 +182,25 @@ const AreasWeServe = () => {
           <div className="bg-white overflow-hidden flex flex-col md:flex-row shadow-2xl rounded-3xl border border-[#e2e8f0]">
             <div className="md:w-1/2 p-8 md:p-16 flex flex-col justify-center">
               <span className="sub-title">OUR PROMISE</span>
-              <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-6 leading-[1.2] tracking-[-0.01em]">Our 60-Minute Rapid Response Guarantee</h2>
-              <p className="text-[16px] md:text-[18px] text-[#44464f] mb-10 leading-[1.7]">We maintain a state-of-the-art fleet of restoration vehicles staged across the DFW Metroplex. Each unit is self-contained with industrial-grade extraction and dehumidification equipment.</p>
+              <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-6 leading-[1.2] tracking-[-0.01em]">24/7 Emergency Restoration With a 60-Minute Response Goal</h2>
+              <p className="text-[16px] md:text-[18px] text-[#44464f] mb-10 leading-[1.7]">When disaster strikes, every minute counts. DryState Restoration provides rapid-response water, fire, and storm damage restoration services throughout the Dallas–Fort Worth Metroplex. Our emergency response teams are equipped with professional-grade water extraction, moisture detection, and structural drying equipment to begin mitigation quickly, minimize secondary damage, and help restore your property.</p>
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-10">
                 <div className="p-4 md:p-6 bg-[#f8f9fa] rounded-2xl border border-[#e2e8f0] text-center">
                   <div className="text-[36px] md:text-[48px] font-['Work_Sans'] font-bold text-[#b6171e] mb-1 leading-none">60</div>
                   <div className="font-bold text-[10px] md:text-[12px] text-[#00123d] uppercase tracking-[0.1em]">MINUTES OR LESS</div>
+                  <div className="text-[11px] md:text-[12px] text-[#757681] mt-2 leading-snug">Our Target Emergency Response Time</div>
                 </div>
                 <div className="p-4 md:p-6 bg-[#f8f9fa] rounded-2xl border border-[#e2e8f0] text-center">
                   <div className="text-[36px] md:text-[48px] font-['Work_Sans'] font-bold text-[#b6171e] mb-1 leading-none">24/7</div>
-                  <div className="font-bold text-[10px] md:text-[12px] text-[#00123d] uppercase tracking-[0.1em]">AVAILABILITY</div>
+                  <div className="font-bold text-[10px] md:text-[12px] text-[#00123d] uppercase tracking-[0.1em]">EMERGENCY SERVICE</div>
+                  <div className="text-[11px] md:text-[12px] text-[#757681] mt-2 leading-snug">Ready When You Need Us Most</div>
                 </div>
               </div>
               <a href="tel:2147851130" className="bg-[#00123d] text-white font-['Work_Sans'] font-bold py-4 md:py-5 w-full hover:bg-[#000e2e] transition-colors uppercase tracking-[0.15em] text-[14px] md:text-[15px] rounded-xl shadow-lg no-underline flex items-center justify-center gap-2">
                 <span className="material-symbols-outlined">call</span>
-                CALL 214-785-1130
+                CALL (214) 785-1130
               </a>
+              <p className="text-center text-[13px] md:text-[14px] text-[#757681] mt-3">Get Immediate Restoration Assistance</p>
             </div>
             <div className="md:w-1/2 relative h-[300px] md:h-auto">
               <img 
@@ -279,17 +282,18 @@ const AreasWeServe = () => {
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
             </div>
             <div className="relative z-10 max-w-3xl mx-auto">
-              <h2 className="text-[32px] md:text-[42px] font-['Work_Sans'] font-bold mb-6 leading-[1.1] tracking-[-0.02em]">Ready to Help Your Community</h2>
-              <p className="text-[17px] md:text-[20px] text-white/70 mb-10 md:mb-12 leading-[1.6]">Don't wait for damage to worsen. Contact DryState LLC now for a professional assessment and immediate restoration action anywhere in North Texas.</p>
+              <span className="inline-block text-[#b3c5ff] text-[11px] md:text-[12px] font-bold tracking-[0.2em] uppercase mb-5">WE'RE HERE WHEN YOU NEED US</span>
+              <h2 className="text-[32px] md:text-[42px] font-['Work_Sans'] font-bold mb-6 leading-[1.1] tracking-[-0.02em]">Your Local Restoration Experts Are Ready 24/7</h2>
+              <p className="text-[17px] md:text-[20px] text-white/70 mb-10 md:mb-12 leading-[1.6]">Water, fire, or storm damage? Don't let property damage get worse. DryState Restoration provides 24/7 emergency restoration services throughout North Texas and the Dallas–Fort Worth Metroplex. Our experienced team is ready to respond, assess the damage, and provide professional restoration solutions to help protect your property and restore your peace of mind.</p>
               <div className="flex flex-row flex-wrap justify-center gap-4 md:gap-6">
                 <a className="bg-[#b6171e] text-white font-['Work_Sans'] font-bold px-8 py-4 md:px-12 md:py-5 flex items-center justify-center gap-3 rounded-xl shadow-lg hover:bg-[#9a141a] hover:scale-105 transition-all text-[16px] md:text-[18px]" href="tel:2147851130">
                   <span className="material-symbols-outlined">call</span>
-                  CALL 214-785-1130
+                  CALL (214) 785-1130
                 </a>
-                <a className="bg-white/10 backdrop-blur-md border border-white/20 text-white font-['Work_Sans'] font-bold px-8 py-4 md:px-12 md:py-5 flex items-center justify-center gap-3 rounded-xl hover:bg-white/20 transition-all text-[16px] md:text-[18px]" href="#">
+                <Link className="bg-white/10 backdrop-blur-md border border-white/20 text-white font-['Work_Sans'] font-bold px-8 py-4 md:px-12 md:py-5 flex items-center justify-center gap-3 rounded-xl hover:bg-white/20 transition-all text-[16px] md:text-[18px] no-underline" to="/contact">
                   <span className="material-symbols-outlined">assignment</span>
-                  GET AN ESTIMATE
-                </a>
+                  GET A FREE ESTIMATE
+                </Link>
               </div>
             </div>
           </div>
