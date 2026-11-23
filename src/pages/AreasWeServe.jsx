@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
+import Testimonials from '../components/Testimonials';
 import { getCity, locations } from '../data/locations';
 
 // Renders a city name as a link to its dedicated page when one exists,
@@ -63,16 +64,19 @@ const AreasWeServe = () => {
         </div>
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 w-full py-12 md:py-20 reveal">
           <div className="max-w-3xl text-left">
-            <span className="inline-block py-1 px-3 bg-[#b6171e] text-white font-bold text-[10px] md:text-[12px] uppercase tracking-[0.1em] mb-6">NOW SERVING ALL OF DFW</span>
-            <h1 className="text-[32px] md:text-[56px] font-['Work_Sans'] font-bold text-white mb-6 leading-[1.1] tracking-[-0.02em]">Trusted Restoration Across the DFW Metroplex</h1>
-            <p className="text-[16px] md:text-[18px] text-white/90 mb-10 max-w-xl leading-[1.6]">When disaster strikes, every minute counts. DryState LLC provides rapid-response water, fire, and mold restoration across North Texas with professional precision.</p>
+            <span className="inline-block py-1 px-3 bg-[#b6171e] text-white font-bold text-[10px] md:text-[12px] uppercase tracking-[0.1em] mb-6">24/7 EMERGENCY RESTORATION SERVICES</span>
+            <h1 className="text-[32px] md:text-[56px] font-['Work_Sans'] font-bold text-white mb-6 leading-[1.1] tracking-[-0.02em]">Trusted Water, Fire &amp; Storm Damage Restoration Across DFW</h1>
+            <p className="text-[16px] md:text-[18px] text-white/90 mb-10 max-w-2xl leading-[1.6]">When disaster strikes, every minute matters. DryState Restoration provides fast, professional water damage restoration, fire damage cleanup, storm damage recovery, and mold-related restoration services throughout Dallas–Fort Worth and North Texas. Our experienced team is available 24/7 to help minimize property damage, protect your home or business, and restore your peace of mind.</p>
             <div className="flex flex-row flex-wrap gap-4 justify-start">
               <a href="tel:2147851130" className="bg-[#b6171e] text-white font-['Work_Sans'] font-bold text-[14px] md:text-[16px] px-6 md:px-8 py-4 flex items-center justify-center gap-2 hover:bg-[#9a141a] transition-all no-underline rounded-[4px]">
                 <span className="material-symbols-outlined text-white text-[20px]">call</span>
-                CALL 214-785-1130
+                CALL (214) 785-1130
               </a>
-              <button className="border-2 border-white text-white font-['Work_Sans'] font-bold text-[14px] md:text-[16px] px-6 md:px-8 py-4 hover:bg-white/10 transition-all rounded-[4px]">
-                VIEW SERVICE AREAS
+              <button
+                onClick={() => document.getElementById('service-areas')?.scrollIntoView({ behavior: 'smooth' })}
+                className="border-2 border-white text-white font-['Work_Sans'] font-bold text-[14px] md:text-[16px] px-6 md:px-8 py-4 hover:bg-white/10 transition-all rounded-[4px]"
+              >
+                EXPLORE OUR SERVICE AREAS
               </button>
             </div>
           </div>
@@ -86,17 +90,17 @@ const AreasWeServe = () => {
       <section className="py-16 md:py-20 bg-white reveal">
         <div className="max-w-[1400px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
           <div className="text-center md:text-left">
-            <span className="text-[#b6171e] text-[11px] md:text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block">STRATEGIC LOCATION</span>
-            <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-6 leading-[1.2] tracking-[-0.01em]">Richland Hills: The Heart of Our DFW Operations</h2>
-            <p className="text-[16px] md:text-[18px] text-[#44464f] mb-10 leading-[1.7]">Headquartered in Richland Hills, DryState LLC is strategically positioned to reach any corner of the DFW Metroplex within an hour. Our central location allows our fleet to deploy instantly to Fort Worth, Dallas, and everywhere in between.</p>
+            <span className="text-[#b6171e] text-[11px] md:text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block">STRATEGIC DFW LOCATION</span>
+            <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-6 leading-[1.2] tracking-[-0.01em]">Centrally Located in Richland Hills, Serving All of Dallas–Fort Worth</h2>
+            <p className="text-[16px] md:text-[18px] text-[#44464f] mb-10 leading-[1.7]">Based in Richland Hills, Texas, DryState Restoration is strategically positioned to provide fast, reliable emergency restoration services throughout the Dallas–Fort Worth Metroplex. Our central location allows our team to efficiently serve communities across Tarrant and Dallas counties, delivering professional water damage restoration, fire damage cleanup, and storm damage recovery when property owners need us most.</p>
             <div className="space-y-4 text-left inline-block md:block">
               <div className="flex items-center gap-4 md:gap-6 p-4 md:p-6 bg-white border border-[#f1f5f9] rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
                 <div className="w-12 h-12 md:w-14 md:h-14 bg-red-50 rounded-lg flex items-center justify-center flex-shrink-0">
                   <span className="material-symbols-outlined text-[#b6171e] text-xl md:text-2xl">speed</span>
                 </div>
                 <div>
-                  <h3 className="font-['Work_Sans'] font-bold text-[#00123d] mb-1 text-[17px] md:text-[19px]">Rapid Deployment Fleet</h3>
-                  <p className="text-[#44464f] text-[14px] md:text-[15px] leading-relaxed">Fully equipped restoration trucks stationed throughout Tarrant and Dallas counties.</p>
+                  <h3 className="font-['Work_Sans'] font-bold text-[#00123d] mb-1 text-[17px] md:text-[19px]">Rapid Emergency Response</h3>
+                  <p className="text-[#44464f] text-[14px] md:text-[15px] leading-relaxed">Our restoration teams are equipped with professional-grade water extraction, moisture detection, and structural drying equipment. With 24/7 emergency availability, we're prepared to respond promptly, minimize secondary damage, and begin the restoration process.</p>
                 </div>
               </div>
               <div className="flex items-center gap-4 md:gap-6 p-4 md:p-6 bg-white border border-[#f1f5f9] rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
@@ -104,8 +108,8 @@ const AreasWeServe = () => {
                   <span className="material-symbols-outlined text-[#b6171e] text-xl md:text-2xl">location_on</span>
                 </div>
                 <div>
-                  <h3 className="font-['Work_Sans'] font-bold text-[#00123d] mb-1 text-[17px] md:text-[19px]">Hyper-Local Knowledge</h3>
-                  <p className="text-[#44464f] text-[14px] md:text-[15px] leading-relaxed">We understand the unique environmental factors across North Texas municipalities.</p>
+                  <h3 className="font-['Work_Sans'] font-bold text-[#00123d] mb-1 text-[17px] md:text-[19px]">Local Knowledge. Trusted Restoration Expertise.</h3>
+                  <p className="text-[#44464f] text-[14px] md:text-[15px] leading-relaxed">We understand the unique challenges North Texas properties face, from severe thunderstorms and flash flooding to burst pipes and unexpected water damage. Our local experience helps us deliver effective restoration solutions tailored to the needs of homeowners and businesses throughout the DFW Metroplex.</p>
                 </div>
               </div>
             </div>
@@ -121,7 +125,7 @@ const AreasWeServe = () => {
       </section>
 
       {/* Location Pages Directory */}
-      <section className="py-16 md:py-24 bg-[#f8f9fa] reveal border-t border-slate-200">
+      <section id="service-areas" className="py-16 md:py-24 bg-[#f8f9fa] reveal border-t border-slate-200">
         <div className="max-w-[1280px] mx-auto px-6">
           <div className="text-center mb-12 md:mb-16">
             <span className="text-[#b6171e] text-[11px] md:text-[12px] font-bold tracking-[0.2em] uppercase mb-4 block">EXPLORE OUR SERVICE AREAS</span>
@@ -159,18 +163,18 @@ const AreasWeServe = () => {
         </div>
         <div className="max-w-[1400px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12 md:gap-16 relative z-10">
           <div className="lg:col-span-1 text-center md:text-left">
-            <span className="sub-title !text-white/60">LOCAL EXPERTISE</span>
-            <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold mb-6 leading-[1.2] tracking-[-0.01em] text-white">Why Local Response Matters</h2>
-            <p className="text-[16px] md:text-[18px] text-white/70 leading-[1.7]">In North Texas, weather patterns and soil conditions create unique challenges for property restoration that only locals understand.</p>
+            <span className="sub-title !text-white/60">LOCAL RESTORATION EXPERTISE</span>
+            <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold mb-6 leading-[1.2] tracking-[-0.01em] text-white">Why Fast, Local Restoration Response Matters</h2>
+            <p className="text-[16px] md:text-[18px] text-white/70 leading-[1.7]">When water, fire, or storm damage strikes, every minute matters. North Texas properties face unique challenges from severe storms, sudden flooding, and seasonal humidity. DryState Restoration combines local knowledge with professional restoration solutions to help homeowners and businesses throughout the Dallas–Fort Worth area recover quickly and minimize further property damage.</p>
           </div>
           <div className="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
             <div className="border-l-2 border-[#b6171e] pl-6 md:pl-8">
-              <h3 className="text-[20px] md:text-[22px] font-['Work_Sans'] font-bold mb-3 text-white">Rapid Secondary Damage Prevention</h3>
-              <p className="text-[15px] md:text-[16px] text-white/60 leading-[1.7]">Richland Hills humidity can cause severe mold issues in as little as 24-48 hours. Our local proximity allows us to begin drying procedures immediately.</p>
+              <h3 className="text-[20px] md:text-[22px] font-['Work_Sans'] font-bold mb-3 text-white">Fast Response to Prevent Secondary Damage</h3>
+              <p className="text-[15px] md:text-[16px] text-white/60 leading-[1.7]">Excess moisture can lead to mold growth, structural deterioration, and costly repairs if left untreated. Our 24/7 emergency restoration team serves Richland Hills and surrounding DFW communities, providing prompt water extraction, moisture detection, and professional structural drying to help prevent additional damage.</p>
             </div>
             <div className="border-l-2 border-[#b6171e] pl-6 md:pl-8">
-              <h3 className="text-[20px] md:text-[22px] font-['Work_Sans'] font-bold mb-3 text-white">Deep DFW Network</h3>
-              <p className="text-[15px] md:text-[16px] text-white/60 leading-[1.7]">We work directly with local DFW insurance adjusters and city building departments, streamlining the approval process for your restoration project.</p>
+              <h3 className="text-[20px] md:text-[22px] font-['Work_Sans'] font-bold mb-3 text-white">Local Expertise &amp; Seamless Restoration Coordination</h3>
+              <p className="text-[15px] md:text-[16px] text-white/60 leading-[1.7]">As a restoration company serving the Dallas–Fort Worth Metroplex, we understand the challenges North Texas property owners face. From detailed damage assessments to insurance claim documentation and restoration coordination, our team helps simplify the recovery process, reduce unnecessary delays, and restore your property with confidence.</p>
             </div>
           </div>
         </div>
@@ -214,40 +218,8 @@ const AreasWeServe = () => {
         </div>
       </section>
 
-      {/* Testimonials by Location */}
-      <section className="py-16 md:py-20 bg-white reveal">
-        <div className="max-w-[1400px] mx-auto px-6">
-          <div className="text-center mb-12 md:mb-16">
-            <span className="sub-title">TESTIMONIALS</span>
-            <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-4 leading-[1.2] tracking-[-0.01em]">Community Success Stories</h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { name: "Sarah J.", role: "Richland Hills Resident", text: "Our burst pipe in Richland Hills happened at 2 AM. DryState was there before 3 AM and saved our hardwood floors. Professional and efficient." },
-              { name: "Marcus R.", role: "Fort Worth Business Owner", text: "The smoke damage in our Fort Worth office was extensive. They handled the entire insurance claim and the cleaning was flawless." },
-              { name: "Elena W.", role: "Dallas Homeowner", text: "Used them for property restoration in Dallas after the spring storms. Knowledgeable crew and they explained everything clearly." }
-            ].map((review, idx) => (
-              <div key={idx} className="p-8 md:p-10 bg-[#f8f9fa] border border-[#e2e8f0] flex flex-col h-full rounded-2xl shadow-sm hover:shadow-md transition-shadow relative">
-                <div className="flex text-[#fbbf24] mb-6">
-                  {[...Array(5)].map((_, i) => (
-                    <span key={i} className="material-symbols-outlined fill-1 text-[18px] md:text-[20px]">star</span>
-                  ))}
-                </div>
-                <p className="text-[#44464f] text-[16px] md:text-[17px] italic mb-8 leading-[1.7]">"{review.text}"</p>
-                <div className="mt-auto flex items-center gap-4">
-                  <div className="w-10 h-10 md:w-12 md:h-12 bg-[#00123d] rounded-full flex items-center justify-center text-white font-bold text-[16px] md:text-[18px]">
-                    {review.name[0]}
-                  </div>
-                  <div>
-                    <p className="font-bold text-[#00123d] text-[15px] md:text-[16px] leading-tight">{review.name}</p>
-                    <p className="text-[13px] md:text-[14px] text-[#757681]">{review.role}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Live Google Reviews (Featurable widget — same as homepage) */}
+      <Testimonials />
 
       {/* FAQ Section */}
       <section className="py-16 md:py-20 bg-[#f8f9fa] reveal">
