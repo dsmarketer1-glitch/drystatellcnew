@@ -2159,3 +2159,88 @@ button {
     padding: 80px 0;
   }
 }
+
+/* ===================== DryState Chat Widget ===================== */
+.dschat { position: fixed; right: 20px; bottom: 20px; z-index: 59; font-family: 'Inter', system-ui, sans-serif; }
+
+.dschat-launcher {
+  display: flex; align-items: center; gap: 10px;
+  background: #b6171e; color: #fff; border: none; cursor: pointer;
+  padding: 14px 20px 14px 16px; border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(182, 23, 30, 0.35);
+  font-weight: 800; font-size: 15px; transition: transform .15s ease, background .15s ease;
+}
+.dschat-launcher:hover { background: #930010; transform: translateY(-2px); }
+.dschat-launcher .material-symbols-outlined { font-size: 24px; }
+.dschat-launcher-label { white-space: nowrap; }
+
+.dschat-panel {
+  width: 370px; max-width: calc(100vw - 32px); height: 560px; max-height: calc(100vh - 110px);
+  background: #fff; border-radius: 18px; overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: 0 24px 60px rgba(0, 18, 61, 0.28); border: 1px solid #e2e8f0;
+  animation: dschat-pop .18s ease-out;
+}
+@keyframes dschat-pop { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+
+.dschat-header {
+  background: #00123d; color: #fff; padding: 14px 16px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.dschat-header-id { display: flex; align-items: center; gap: 12px; }
+.dschat-avatar {
+  width: 42px; height: 42px; border-radius: 50%; background: #b6171e;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.dschat-avatar .material-symbols-outlined { font-size: 24px; color: #fff; }
+.dschat-title { font-weight: 800; font-size: 15px; line-height: 1.2; }
+.dschat-status { font-size: 11.5px; color: #b3c5ff; display: flex; align-items: center; gap: 6px; margin-top: 2px; }
+.dschat-dot { width: 7px; height: 7px; border-radius: 50%; background: #35d07f; display: inline-block; }
+.dschat-close { background: transparent; border: none; color: #fff; cursor: pointer; opacity: .8; display: flex; }
+.dschat-close:hover { opacity: 1; }
+
+.dschat-body { flex: 1; overflow-y: auto; padding: 18px 16px; background: #f8f9fa; display: flex; flex-direction: column; gap: 10px; }
+.dschat-msg { max-width: 82%; padding: 10px 14px; font-size: 14px; line-height: 1.5; border-radius: 16px; white-space: pre-wrap; }
+.dschat-msg-bot { align-self: flex-start; background: #fff; color: #1f2937; border: 1px solid #e8ecf1; border-bottom-left-radius: 4px; }
+.dschat-msg-user { align-self: flex-end; background: #00123d; color: #fff; border-bottom-right-radius: 4px; }
+
+.dschat-callbtn {
+  align-self: flex-start; margin-top: 4px;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #b6171e; color: #fff; text-decoration: none;
+  padding: 12px 18px; border-radius: 10px; font-weight: 800; font-size: 15px;
+  box-shadow: 0 6px 18px rgba(182,23,30,.3);
+}
+.dschat-callbtn:hover { background: #930010; }
+.dschat-callbtn .material-symbols-outlined { font-size: 20px; }
+
+.dschat-input { border-top: 1px solid #eef1f4; padding: 12px; background: #fff; }
+.dschat-textrow { display: flex; gap: 8px; align-items: center; }
+.dschat-textrow input, .dschat-textrow select {
+  flex: 1; min-width: 0; border: 1px solid #d7dde3; border-radius: 10px;
+  padding: 11px 12px; font-size: 14px; font-family: inherit; color: #1f2937; background: #fff; outline: none;
+}
+.dschat-textrow input:focus, .dschat-textrow select:focus { border-color: #00123d; }
+.dschat-textrow button {
+  flex-shrink: 0; width: 44px; height: 44px; border: none; border-radius: 10px;
+  background: #00123d; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+.dschat-textrow button:hover { background: #0f265c; }
+.dschat-textrow button:disabled { opacity: .4; cursor: not-allowed; }
+
+.dschat-choices { display: flex; flex-direction: column; gap: 8px; }
+.dschat-choice {
+  width: 100%; text-align: left; border: 1px solid #d7dde3; background: #fff; color: #00123d;
+  padding: 12px 14px; border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit;
+}
+.dschat-choice:hover { border-color: #00123d; background: #f3f6fb; }
+.dschat-choice-danger { background: #b6171e; color: #fff; border-color: #b6171e; }
+.dschat-choice-danger:hover { background: #930010; color: #fff; }
+
+.dschat-footnote { text-align: center; font-size: 11px; color: #9aa3ad; padding: 2px 0; }
+
+@media (max-width: 480px) {
+  .dschat { right: 12px; bottom: 12px; left: 12px; }
+  .dschat-launcher { margin-left: auto; }
+  .dschat-panel { width: 100%; height: 72vh; max-height: calc(100vh - 90px); }
+}

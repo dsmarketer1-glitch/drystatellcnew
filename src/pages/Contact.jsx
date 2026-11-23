@@ -101,6 +101,10 @@ const Contact = () => {
               <h2 className="text-[28px] md:text-[36px] font-['Work_Sans'] font-bold text-[#00123d] mb-4">Request an Inspection</h2>
               <p className="text-[15px] md:text-[16px] text-[#44464f] mb-10 leading-relaxed">For non-emergencies, fill out the form below and a restoration specialist will contact you within 2 hours to schedule a free site assessment.</p>
               <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
+                {/* Hidden fields so the shared EmailJS template (used by the chatbot too) populates consistently */}
+                <input type="hidden" name="source" value="Contact Us Page" />
+                <input type="hidden" name="emergency" value="Not specified" />
+                <input type="hidden" name="address" value="Not provided" />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-[10px] md:text-[11px] font-black text-[#00123d] tracking-widest uppercase">FULL NAME</label>

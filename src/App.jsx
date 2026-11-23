@@ -22,6 +22,7 @@ import Privacy from './pages/Privacy';
 import Projects from './pages/Projects';
 import Blog from './pages/Blog';
 import ScrollToTop from './components/ScrollToTop';
+import ChatWidget from './components/ChatWidget';
 
 // Lazy-loaded: the team tool pulls in the Firebase SDK, which we keep out of
 // the main bundle so public pages stay lean.
@@ -63,6 +64,7 @@ function App() {
           <Route path="/:city" element={<LocationPage />} />
           <Route path="/:city/:community" element={<LocationPage />} />
         </Routes>
+        <ChatWidget />
       </div>
     </Router>
   );
