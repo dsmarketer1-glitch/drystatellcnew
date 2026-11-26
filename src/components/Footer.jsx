@@ -24,10 +24,6 @@ const serviceCategories = [
     items: [{ label: 'Reconstruction Service', to: '/services/reconstruction' }],
   },
   {
-    name: 'Mold',
-    items: [{ label: 'Mold Removal Services', to: '/services/mold-removal' }],
-  },
-  {
     name: 'Content',
     items: [{ label: 'Content Cleaning and Packing', to: '/services/content-cleaning' }],
   },
