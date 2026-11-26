@@ -43,15 +43,15 @@ function BaseServicePage({ content }) {
           <div className="max-w-[1280px] mx-auto px-6 w-full text-white">
             <div className="max-w-2xl">
               <span className="bg-secondary text-white px-4 py-1 text-label-caps inline-block mb-4">{content.eyebrow || "24/7 EMERGENCY RESPONSE"}</span>
-              <h1 className="font-h1 text-h1 mb-6">Expert {content.title} in Richland Hills</h1>
+              <h1 className="font-h1 text-h1 mb-6">{content.heroTitle || `Expert ${content.title} in Richland Hills`}</h1>
               <p className="font-body-lg text-body-lg mb-8 opacity-90">{content.heroDesc}</p>
               <div className="flex flex-wrap gap-4">
                 <a href="tel:2147851130" className="bg-secondary hover:bg-secondary/90 text-white font-cta text-cta px-8 py-4 flex items-center gap-2 border-none transition-transform active:scale-95 no-underline">
                   <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>emergency</span>
-                  Call 214-785-1130
+                  {content.ctaPrimaryLabel || "Call 214-785-1130"}
                 </a>
                 <Link to="/contact" className="border-2 border-white hover:bg-white hover:text-primary text-white font-cta text-cta px-8 py-4 transition-all bg-transparent no-underline flex items-center justify-center">
-                  Get Free Estimate
+                  {content.ctaSecondaryLabel || "Get Free Estimate"}
                 </Link>
               </div>
             </div>

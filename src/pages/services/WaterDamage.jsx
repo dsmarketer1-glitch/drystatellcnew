@@ -3,7 +3,11 @@ import BaseServicePage from '../BaseServicePage';
 
 const content = {
   title: "Water Damage Restoration",
-  heroDesc: "Immediate response to flooding, leaks, and storm damage. We arrive in 60 minutes or less to protect your property and peace of mind.",
+  eyebrow: "24/7 EMERGENCY WATER DAMAGE RESPONSE",
+  heroTitle: "Water Damage Restoration in Richland Hills & Dallas–Fort Worth",
+  heroDesc: "When flooding, burst pipes, or storm damage strike, every minute matters. DryState LLC provides 24/7 emergency water damage restoration, including professional water extraction, cleanup, and structural drying. Our team arrives in 60 minutes or less to help minimize damage, protect your property, and begin restoring your peace of mind.",
+  ctaPrimaryLabel: "Call Now: (214) 785-1130",
+  ctaSecondaryLabel: "Request Your Free Estimate",
   heroChecklist: [
     "IICRC Certified Professionals",
     "60-Minute Arrival Guarantee",
