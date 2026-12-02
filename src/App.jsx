@@ -21,6 +21,7 @@ import LocationPage from './pages/LocationPage';
 import Privacy from './pages/Privacy';
 import Projects from './pages/Projects';
 import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
 import ScrollToTop from './components/ScrollToTop';
 import ChatWidget from './components/ChatWidget';
 
@@ -43,6 +44,7 @@ function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/pins" element={<Projects />} />
           <Route path="/team/pin" element={<Suspense fallback={null}><TeamPin /></Suspense>} />
           <Route path="/services" element={<WaterDamage />} />

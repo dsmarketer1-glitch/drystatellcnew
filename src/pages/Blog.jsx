@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
+import { postsByDate } from '../data/blogPosts';
 
 const Blog = () => {
   useEffect(() => {
@@ -39,36 +40,42 @@ const Blog = () => {
       {/* Trust Bar */}
       <TrustBar />
 
-      {/* Coming soon */}
-      <section className="py-16 md:py-24">
-        <div className="max-w-[760px] mx-auto px-6">
-          <div className="bg-white border border-slate-200 rounded-2xl shadow-sm p-8 md:p-14 text-center reveal">
-            <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-[#dbe1ff] flex items-center justify-center">
-              <span className="material-symbols-outlined text-[32px] text-[#00123d]">edit_note</span>
-            </div>
-            <h2 className="text-[24px] md:text-[32px] font-['Work_Sans'] font-black text-[#00123d] mb-4">
-              Articles Coming Soon
-            </h2>
-            <p className="text-[15px] md:text-[17px] text-[#44464f] leading-[1.8] mb-8 max-w-[560px] mx-auto">
-              We're putting together helpful, easy-to-read articles on preventing and handling
-              property damage. Check back soon — in the meantime, our team is available 24/7 if
-              you need help right now.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="tel:2147851130"
-                className="inline-flex items-center justify-center gap-2 bg-[#b6171e] text-white px-7 py-4 rounded-[4px] font-black text-[14px] uppercase tracking-widest hover:bg-[#930010] transition-all shadow-lg no-underline"
-              >
-                <span className="material-symbols-outlined text-[20px]">call</span>
-                Call 214-785-1130
-              </a>
+      {/* Article grid */}
+      <section className="py-16 md:py-20">
+        <div className="max-w-[1100px] mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+            {postsByDate.map((post) => (
               <Link
-                to="/contact"
-                className="inline-flex items-center justify-center gap-2 bg-white border-2 border-[#00123d] text-[#00123d] px-7 py-4 rounded-[4px] font-black text-[14px] uppercase tracking-widest hover:bg-[#00123d] hover:text-white transition-all no-underline"
+                key={post.slug}
+                to={`/blog/${post.slug}`}
+                className="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition-all no-underline flex flex-col"
               >
-                Request Service
+                <div className="aspect-[16/10] overflow-hidden bg-[#f1f5f9]">
+                  <img
+                    src={post.image}
+                    alt={post.imageAlt}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-6 md:p-7 flex flex-col flex-1">
+                  <div className="flex items-center gap-3 mb-3">
+                    <span className="text-[10px] uppercase tracking-[0.1em] font-bold text-[#b6171e]">{post.category}</span>
+                    <span className="w-1 h-1 rounded-full bg-slate-300"></span>
+                    <span className="text-[12px] text-[#757681]">{post.dateDisplay}</span>
+                  </div>
+                  <h2 className="text-[19px] md:text-[22px] font-['Work_Sans'] font-bold text-[#00123d] leading-snug mb-3 group-hover:text-[#b6171e] transition-colors">
+                    {post.title}
+                  </h2>
+                  <p className="text-[14px] md:text-[15px] text-[#44464f] leading-[1.7] mb-5 line-clamp-3">
+                    {post.excerpt}
+                  </p>
+                  <span className="mt-auto inline-flex items-center gap-1 text-[13px] font-bold text-[#00123d] group-hover:text-[#b6171e] transition-colors">
+                    Read Article
+                    <span className="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                  </span>
+                </div>
               </Link>
-            </div>
+            ))}
           </div>
         </div>
       </section>
