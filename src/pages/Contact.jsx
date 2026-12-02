@@ -220,7 +220,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-[9px] md:text-[10px] font-black text-slate-400 uppercase tracking-widest">EMAIL SUPPORT</p>
-                    <p className="text-[16px] md:text-[18px] font-black text-[#00123d]">Office@DryStateLLC.com</p>
+                    <p className="text-[16px] md:text-[18px] font-black text-[#00123d]">texas@drystatellc.com</p>
                   </div>
                 </div>
               </div>

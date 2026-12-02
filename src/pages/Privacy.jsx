@@ -175,8 +175,8 @@ const Privacy = () => {
                 </p>
                 <p className="text-[15px] text-[#44464f]">
                   Email:{' '}
-                  <a href="mailto:office@drystatellc.com" className="font-bold text-[#00123d] hover:text-[#b6171e] transition-colors no-underline">
-                    office@drystatellc.com
+                  <a href="mailto:texas@drystatellc.com" className="font-bold text-[#00123d] hover:text-[#b6171e] transition-colors no-underline">
+                    texas@drystatellc.com
                   </a>
                 </p>
               </div>
