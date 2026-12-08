@@ -1,7 +1,8 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import Footer from '../components/Footer';
 import { getPost, postsByDate } from '../data/blogPosts';
+import useSeo from '../hooks/useSeo';
 
 const Block = ({ block }) => {
   if (typeof block === 'string') {
@@ -33,15 +34,10 @@ const BlogPost = () => {
   const { slug } = useParams();
   const post = getPost(slug);
 
-  useEffect(() => {
-    if (post) {
-      const prev = document.title;
-      document.title = `${post.title} | DryState Restoration`;
-      return () => {
-        document.title = prev;
-      };
-    }
-  }, [post]);
+  useSeo({
+    title: post ? `${post.title} | DryState Restoration` : undefined,
+    description: post ? post.metaDescription : undefined,
+  });
 
   if (!post) return <Navigate to="/blog" replace />;
 

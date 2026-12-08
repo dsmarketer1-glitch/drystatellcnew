@@ -271,6 +271,156 @@ export const blogPosts = [
       { label: 'Contact DryState', to: '/contact' },
     ],
   },
+
+  {
+    slug: 'protect-home-after-north-texas-storms',
+    title: 'How to Protect Your Home After Severe Storms in North Texas',
+    category: 'Storm Damage Recovery',
+    date: '2026-12-08',
+    dateDisplay: 'December 8, 2026',
+    readingTime: '6 min read',
+    metaDescription:
+      'Learn how to protect your North Texas home after severe storms, including safety precautions, documenting damage, water intrusion, and emergency restoration.',
+    excerpt:
+      'Severe thunderstorms can leave North Texas homes exposed to roof leaks, broken windows, and hidden moisture. Learn how to inspect safely, document damage, arrange temporary protection, and respond to water intrusion after a storm.',
+    image: '/assets/storm-damage-hero.jpg',
+    imageAlt: 'Residential roof damage after a severe North Texas thunderstorm.',
+    body: [
+      'Severe weather can leave homeowners dealing with damaged roofs, broken windows, standing water, fallen branches, and unexpected interior damage.',
+      'Across the Dallas–Fort Worth Metroplex, thunderstorms, strong winds, hail, and heavy rainfall can create property damage that requires immediate attention.',
+      'The safest recovery process begins with identifying hazards, documenting what happened, protecting exposed areas, and addressing any water that entered the building.',
+      'Whether your home has suffered visible storm damage or you suspect a hidden problem, understanding the next steps can help protect your property and prevent avoidable complications.',
+
+      { h2: 'Before the Storm: Prepare Your Property' },
+      'Preparation cannot eliminate every storm-related risk, but it can help reduce preventable damage.',
+      'Before severe weather approaches, consider these measures:',
+      {
+        ul: [
+          'Keep gutters and downspouts clear so rainwater can drain appropriately.',
+          'Inspect accessible areas for existing roof leaks or water stains.',
+          'Secure lightweight outdoor furniture and other loose objects.',
+          'Trim potentially hazardous tree branches through qualified tree-care professionals.',
+          'Know where your household will shelter during severe weather.',
+          'Keep flashlights, emergency supplies, and weather alerts accessible.',
+          'Review insurance information and maintain a basic home inventory.',
+        ],
+      },
+      'The National Weather Service provides storm watches and warnings to help residents make informed safety decisions.',
+      'If a severe thunderstorm or tornado warning is issued, follow official instructions rather than attempting last-minute property repairs.',
+
+      { h2: 'Step 1: Wait Until Conditions Are Safe' },
+      'The first priority after a storm is personal safety.',
+      'Do not immediately go outside if dangerous weather remains in the area.',
+      'Even after heavy rain or strong winds have stopped, damaged structures, fallen utility lines, and unstable trees may present significant hazards.',
+      'Before inspecting your property:',
+      {
+        ul: [
+          'Confirm that immediate weather threats have passed.',
+          'Check official emergency information.',
+          'Avoid downed power lines.',
+          'Stay away from standing floodwater.',
+          'Do not enter areas with visible structural instability.',
+          'Keep children and pets away from debris and damaged structures.',
+        ],
+      },
+      'If a tree has fallen onto a house, an electrical service has been damaged, or a building appears unstable, contact the appropriate emergency service or qualified professional.',
+      'Never assume that a damaged area is safe simply because the storm is over.',
+
+      { h2: 'Step 2: Inspect for Visible Damage From a Safe Location' },
+      'If it is safe, begin with a visual assessment from the ground. Look for obvious damage involving the roof, siding, exterior doors, windows, gutters, and surrounding property.',
+      'Common storm-related warning signs include:',
+      {
+        ul: [
+          'Missing or displaced roofing materials: wind and hail can damage roof coverings and create potential entry points for rainwater.',
+          'Broken windows or damaged doors: openings can expose interior spaces to wind-driven rain and debris.',
+          'Water stains on ceilings: new stains may indicate that water entered through a roof or exterior building assembly.',
+          'Wet walls or flooring: rainwater can migrate beyond the original entry point.',
+          'Fallen branches and debris: these may conceal additional damage and create safety hazards.',
+        ],
+      },
+      'Do not climb onto a roof, unstable ladder, or damaged structure to investigate. Roof inspections and emergency stabilization should be performed by qualified professionals when appropriate.',
+
+      { h2: 'Step 3: Document the Damage' },
+      'Photographs and videos can be valuable when discussing repairs with contractors and communicating with an insurance provider. Document visible damage from safe locations.',
+      'Record:',
+      {
+        ul: [
+          'Roof and exterior damage.',
+          'Broken windows and doors.',
+          'Water stains and wet interior surfaces.',
+          'Damaged ceilings, walls, and flooring.',
+          'Affected furniture and personal belongings.',
+          'Fallen trees, branches, and debris.',
+        ],
+      },
+      'Take both wide-angle photographs and closer views. If possible, note approximately when the damage was discovered and whether water intrusion is ongoing.',
+      'Keep receipts for necessary emergency protective measures and restoration expenses. Contact your insurance provider for instructions regarding claims, documentation, and coverage.',
+
+      { h2: 'Step 4: Protect Openings and Exposed Areas' },
+      'A damaged roof or broken window can allow additional water to enter during subsequent rainfall. Temporary protective measures may be necessary to reduce ongoing exposure.',
+      'Depending on the circumstances, restoration professionals may recommend:',
+      'Emergency roof tarping. Temporary roof tarping can help limit additional water intrusion until appropriate permanent repairs are arranged. Because roof work can involve unstable surfaces, electrical hazards, and fall risks, it should be handled by qualified personnel.',
+      'Emergency board-up. Broken windows, damaged doors, and other exposed openings may require temporary boarding or stabilization. Board-up services can help protect affected areas from additional weather exposure and unauthorized access.',
+      'Debris removal and stabilization. Storm debris may need to be removed before damaged areas can be assessed or protected. Large branches, unstable materials, and debris near electrical equipment require particular caution. Temporary stabilization is not a substitute for necessary permanent repairs.',
+
+      { h2: 'Step 5: Address Interior Water Damage Promptly' },
+      'One of the most serious secondary problems following storm damage is moisture entering the home. Rainwater can travel through damaged roofs, walls, windows, and other openings.',
+      'Once inside, water may affect insulation, drywall, framing, carpeting, and flooring. Visible standing water is only part of the concern — moisture may also remain concealed inside building materials.',
+      'Professional water damage restoration can involve:',
+      {
+        ul: [
+          'Evaluating the affected areas.',
+          'Identifying moisture migration.',
+          'Extracting accessible standing water.',
+          'Assessing materials for contamination or deterioration.',
+          'Performing appropriate structural drying.',
+          'Monitoring drying conditions.',
+          'Recommending repairs or reconstruction where necessary.',
+        ],
+      },
+      'According to the U.S. Environmental Protection Agency, water-damaged materials should generally be addressed promptly, within 24–48 hours, to help prevent mold growth.',
+      'If flooding is involved, remember that the water may contain contaminants. Avoid contact and seek appropriate professional assistance.',
+
+      { h2: 'Step 6: Plan Repairs and Reconstruction' },
+      'Once the property is safe and immediate damage has been stabilized, the next phase involves evaluating necessary repairs. The scope depends on what was damaged.',
+      'Some situations may require only limited cleanup and drying, while others involve replacing affected building materials, repairing interior finishes, or coordinating more extensive reconstruction.',
+      'A professional assessment can help distinguish between materials that may be restored and those requiring replacement. Avoid closing wet wall cavities or installing new finishes before underlying moisture issues have been addressed.',
+
+      { h2: 'Special Considerations for DFW Homeowners' },
+      'North Texas properties may experience several storm-related hazards during a single weather event. Strong wind can damage exterior materials, while heavy rainfall may cause water intrusion through the newly exposed areas.',
+      'If a storm causes a power outage, remember that portable generators must be operated outdoors and away from windows, doors, and vents to reduce carbon monoxide risks.',
+      'Homeowners should also monitor the weather forecast after the initial storm. Additional rainfall can worsen damage to exposed areas.',
+      'The most effective recovery plan addresses both visible storm damage and the potential for concealed moisture.',
+    ],
+    faqs: [
+      {
+        q: 'What should I do if my roof leaks during a storm?',
+        a: 'Stay out of unsafe areas, avoid electrical hazards, and do not climb onto the roof during severe weather. Once conditions are safe, arrange qualified assistance for inspection and temporary protection.',
+      },
+      {
+        q: 'Can storm damage cause mold?',
+        a: 'Yes. Water intrusion can create moisture conditions that support mold growth. Prompt source control and appropriate drying help reduce the risk.',
+      },
+      {
+        q: 'Should I document storm damage before repairs?',
+        a: 'Yes, when safe. Photographs, videos, and expense records can assist with communication and insurance documentation. Do not delay measures necessary to protect life or prevent immediate hazards.',
+      },
+      {
+        q: 'Does homeowners insurance cover storm damage?',
+        a: 'Coverage varies depending on the policy, type of damage, cause of loss, deductibles, and exclusions. Review the policy with your insurance provider.',
+      },
+    ],
+    closingTitle: 'Storm Damage Restoration Across Dallas–Fort Worth',
+    closing: [
+      'When severe weather damages your property, timely stabilization and appropriate restoration can help prevent additional complications.',
+      'DryState Restoration provides professional storm and catastrophe recovery services, including emergency board-up, roof tarping, debris removal, water damage mitigation, and reconstruction.',
+      'For storm-related restoration assistance across the Dallas–Fort Worth Metroplex, contact DryState at (214) 785-1130.',
+    ],
+    related: [
+      { label: 'Storm Damage Restoration', to: '/services/storm-damage' },
+      { label: 'Water Damage Restoration', to: '/services/water-damage' },
+    ],
+  },
 ];
 
 // Newest first, for the blog index.
