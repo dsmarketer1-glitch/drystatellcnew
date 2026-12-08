@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Carpet Cleaning Dallas TX | Water Damaged Carpet | DryState",
+  metaDescription:
+    "Carpet cleaning in Dallas TX, plus water damaged carpet cleaning and drying. DryState removes stains, odors and moisture to help save your carpets.",
   eyebrow: "PROFESSIONAL CLEANING SERVICES",
   title: "Professional Carpet Cleaning",
   heroDesc: "Deep cleaning for your home's most important surfaces. We use truck-mounted steam extraction to remove stains, allergens, and deep-seated dirt.",

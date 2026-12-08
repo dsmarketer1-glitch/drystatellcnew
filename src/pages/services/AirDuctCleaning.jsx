@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Air Duct Cleaning Dallas TX | After Fire & Smoke | DryState",
+  metaDescription:
+    "Air duct cleaning in Dallas TX, including duct cleaning after fire or smoke damage. DryState removes soot, dust and odors for cleaner indoor air.",
   eyebrow: "PROFESSIONAL CLEANING SERVICES",
   title: "Air Duct & HVAC Cleaning",
   heroDesc: "Improve your indoor air quality and HVAC efficiency. We provide professional deep cleaning for residential and commercial duct systems.",

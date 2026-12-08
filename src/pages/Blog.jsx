@@ -3,8 +3,14 @@ import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
 import { postsByDate } from '../data/blogPosts';
+import useSeo from '../hooks/useSeo';
 
 const Blog = () => {
+  useSeo({
+    title: 'Our Blog | Water, Fire & Storm Damage Restoration Tips DFW',
+    description:
+      'Our blog from DryState shares practical tips on water damage cleanup, fire and smoke recovery, storm prep, and mold prevention for DFW property owners.',
+  });
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {

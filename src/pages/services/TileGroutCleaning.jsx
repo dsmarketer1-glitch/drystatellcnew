@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Tile and Grout Cleaning Dallas | Grout Cleaning DFW DryState",
+  metaDescription:
+    "Tile and grout cleaning in Dallas and across DFW. DryState deep cleans floors, kitchens and bathrooms to lift built-up dirt and restore a fresh look.",
   eyebrow: "PROFESSIONAL CLEANING SERVICES",
   title: "Tile & Grout Cleaning",
   heroDesc: "Professional restoration for your hard surfaces. We use high-pressure steam and specialized cleaning agents to remove years of buildup and stains.",

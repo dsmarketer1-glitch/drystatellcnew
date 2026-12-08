@@ -2,8 +2,14 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
+import useSeo from '../hooks/useSeo';
 
 const About = () => {
+  useSeo({
+    title: 'About DryState LLC | IICRC Certified Restoration Experts DFW',
+    description:
+      'DryState LLC is an IICRC certified restoration company serving the Dallas-Fort Worth area with 24/7 emergency response for water, fire, and storm damage.',
+  });
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,

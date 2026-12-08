@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Water Damage Reconstruction Dallas | Fire Damage Rebuild DFW",
+  metaDescription:
+    "Water damage reconstruction and fire damage rebuild services in Dallas-Fort Worth. DryState takes you from mitigation to final repairs with one team.",
   title: "Full Structural Reconstruction",
   heroDesc: "Complete rebuilding services after water, fire, or storm damage. We handle everything from framing to final finishes to return your home to its original beauty.",
   heroChecklist: [

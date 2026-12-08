@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Sewage Cleanup Dallas TX | 24/7 Sewage Backup Cleanup DFW",
+  metaDescription:
+    "Sewage backup cleanup in Dallas TX and across DFW. DryState safely removes contaminated water, disinfects affected areas and restores them. Call 24/7.",
   title: "Sewage Cleanup & Removal",
   heroDesc: "Professional biohazard remediation for sewage backups and overflows. We arrive in 60 minutes or less to safely clean and sanitize your property.",
   heroChecklist: [

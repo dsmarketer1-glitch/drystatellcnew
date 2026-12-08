@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Fire Damage Restoration Dallas TX | 24/7 Fire Repair DFW",
+  metaDescription:
+    "Fire damage restoration in Dallas TX and DFW. DryState handles board-up, soot and smoke cleanup, water removal and repairs. IICRC certified, 24/7 help.",
   title: "Fire Damage Restoration",
   heroDesc: "Rapid response to fire, smoke, and soot damage. We arrive in 60 minutes or less to stabilize your property and begin the cleaning process.",
   heroChecklist: [

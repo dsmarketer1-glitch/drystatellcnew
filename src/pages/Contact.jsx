@@ -3,6 +3,7 @@ import emailjs from '@emailjs/browser';
 import Footer from '../components/Footer';
 import ServiceAreaSection from '../components/ServiceAreaSection';
 import TrustBar from '../components/TrustBar';
+import useSeo from '../hooks/useSeo';
 
 // EmailJS credentials — replace these with your own from https://dashboard.emailjs.com
 const EMAILJS_SERVICE_ID = 'service_e1ugpf3';
@@ -11,6 +12,11 @@ const EMAILJS_CONFIRMATION_TEMPLATE_ID = 'template_gbktqm8'; // auto-reply to th
 const EMAILJS_PUBLIC_KEY = 'oy9zG3K10fg8umT6L';
 
 const Contact = () => {
+  useSeo({
+    title: 'Contact DryState LLC | 24/7 Emergency Restoration in DFW',
+    description:
+      'Call DryState at 214-785-1130 or send a service request for 24/7 emergency water, fire, storm, or mold damage restoration anywhere in the DFW Metroplex.',
+  });
   const formRef = useRef(null);
   // status: 'idle' | 'sending' | 'success' | 'error'
   const [status, setStatus] = useState('idle');

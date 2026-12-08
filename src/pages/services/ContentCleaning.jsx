@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Contents Cleaning Dallas | Contents Restoration DFW DryState",
+  metaDescription:
+    "Contents cleaning and restoration in Dallas and DFW after water, fire or smoke damage. DryState packs out, cleans and safely returns your belongings.",
   eyebrow: "PROFESSIONAL CLEANING SERVICES",
   title: "Professional Content Cleaning",
   heroDesc: "Restoring your most valued possessions after a disaster. We provide expert cleaning and deodorization for furniture, electronics, and sentimental items.",

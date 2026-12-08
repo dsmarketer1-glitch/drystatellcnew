@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Storm Damage Restoration Dallas TX | Storm Repair DFW 24/7",
+  metaDescription:
+    "Storm damage restoration in Dallas TX and DFW. DryState provides roof tarping, water removal, drying and repairs after hail, wind and flooding. 24/7.",
   title: "Storm Damage Restoration",
   heroDesc: "Immediate response to wind, hail, and flood damage. We arrive in 60 minutes or less to secure your property and prevent secondary damage.",
   heroChecklist: [

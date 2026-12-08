@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Smoke Damage Cleanup Dallas | Smoke Odor Removal DFW 24/7",
+  metaDescription:
+    "Smoke damage cleanup and smoke odor removal in Dallas and DFW. DryState cleans soot, deodorizes surfaces and restores contents with certified methods.",
   title: "Smoke Damage Restoration",
   heroDesc: "Professional removal of smoke odors and soot residue. We arrive in 60 minutes or less to begin the deep cleaning and deodorization of your property.",
   heroChecklist: [

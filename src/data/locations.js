@@ -64,6 +64,9 @@ export const locations = [
   },
   {
     slug: 'garland',
+    metaTitle: 'Water Damage Restoration Garland TX | Fire Damage Repair',
+    metaDescription:
+      'Water damage restoration and fire damage repair in Garland, TX. DryState\'s IICRC certified crews extract water, remove smoke and rebuild. Call 24/7.',
     name: 'Garland',
     county: 'Dallas County',
     tier: 'primary',
@@ -110,6 +113,9 @@ export const locations = [
   },
   {
     slug: 'irving',
+    metaTitle: 'Irving Water Damage Restoration | 24/7 Water Removal TX',
+    metaDescription:
+      'Irving water damage restoration, emergency water removal, sewage cleanup and mold restoration. DryState\'s certified crews respond 24/7 across Irving, TX.',
     name: 'Irving',
     county: 'Dallas County',
     tier: 'primary',
@@ -152,6 +158,9 @@ export const locations = [
   // ---- Standalone primary cities (no dedicated community pages) ----
   {
     slug: 'richardson',
+    metaTitle: 'Water Damage Restoration Richardson TX | Flood Cleanup 24/7',
+    metaDescription:
+      'Flood cleanup and water damage restoration in Richardson, TX. DryState uses commercial drying gear and moisture mapping to restore your property fast.',
     name: 'Richardson',
     county: 'Dallas & Collin Counties',
     tier: 'primary',
@@ -160,6 +169,9 @@ export const locations = [
   },
   {
     slug: 'mesquite',
+    metaTitle: 'Water Damage Restoration Mesquite TX | Storm Damage Repair',
+    metaDescription:
+      'Water damage restoration and storm damage repair in Mesquite, TX. DryState tarps, dries and restores homes and businesses with 24/7 emergency service.',
     name: 'Mesquite',
     county: 'Dallas County',
     tier: 'primary',
@@ -168,6 +180,9 @@ export const locations = [
   },
   {
     slug: 'plano',
+    metaTitle: 'Water Damage Restoration Plano TX | Burst Pipe Cleanup 24/7',
+    metaDescription:
+      'Burst pipe or leak in Plano, TX? DryState offers 24/7 water damage restoration, water extraction and structural drying with IICRC certified technicians.',
     name: 'Plano',
     county: 'Collin County',
     tier: 'primary',
@@ -176,6 +191,9 @@ export const locations = [
   },
   {
     slug: 'grand-prairie',
+    metaTitle: 'Water Damage Restoration Grand Prairie TX | Mold Remediation',
+    metaDescription:
+      'Water damage restoration, mold remediation and fire damage repair in Grand Prairie, TX. DryState responds 24/7 and helps with insurance paperwork.',
     name: 'Grand Prairie',
     county: 'Dallas & Tarrant Counties',
     tier: 'primary',
@@ -184,6 +202,9 @@ export const locations = [
   },
   {
     slug: 'arlington',
+    metaTitle: 'Water Damage Restoration Arlington TX | Storm Repair 24/7',
+    metaDescription:
+      'Water damage restoration and storm damage repair in Arlington, TX. DryState removes water, dries the structure and works with your insurer. Call 24/7.',
     name: 'Arlington',
     county: 'Tarrant County',
     tier: 'primary',
@@ -192,6 +213,9 @@ export const locations = [
   },
   {
     slug: 'rowlett',
+    metaTitle: 'Water Damage Restoration Rowlett TX | Flood Cleanup 24/7',
+    metaDescription:
+      'Water damage restoration and flood cleanup in Rowlett, TX. DryState removes standing water, dries walls and floors, and helps with insurance claims.',
     name: 'Rowlett',
     county: 'Dallas & Rockwall Counties',
     tier: 'primary',
@@ -200,6 +224,9 @@ export const locations = [
   },
   {
     slug: 'sachse',
+    metaTitle: 'Water Damage Restoration Sachse TX | Local Restoration Pros',
+    metaDescription:
+      'Local restoration company serving Sachse, TX. DryState handles water damage, flooding, fire and storm restoration with fast 24/7 emergency response.',
     name: 'Sachse',
     county: 'Dallas & Collin Counties',
     tier: 'primary',
@@ -208,6 +235,9 @@ export const locations = [
   },
   {
     slug: 'wylie',
+    metaTitle: 'Water Damage Restoration Wylie TX | Mold Remediation 24/7',
+    metaDescription:
+      'Water damage restoration and mold remediation in Wylie, TX. DryState detects hidden moisture, stops mold growth and restores your home. Call 24/7.',
     name: 'Wylie',
     county: 'Collin County',
     tier: 'primary',
@@ -216,6 +246,9 @@ export const locations = [
   },
   {
     slug: 'murphy',
+    metaTitle: 'Water Damage Restoration Murphy TX | 24/7 Emergency Services',
+    metaDescription:
+      'Reliable restoration company in Murphy, TX for water, fire and storm damage. DryState\'s certified crews respond 24/7 and restore your property fast.',
     name: 'Murphy',
     county: 'Collin County',
     tier: 'primary',
@@ -224,6 +257,9 @@ export const locations = [
   },
   {
     slug: 'sunnyvale',
+    metaTitle: 'Water Damage Restoration Sunnyvale TX | 24/7 Fast Flood Help',
+    metaDescription:
+      'Flood cleanup and water damage restoration in Sunnyvale, TX. DryState extracts water, dries the structure and prevents mold with 24/7 emergency help.',
     name: 'Sunnyvale',
     county: 'Dallas County',
     tier: 'primary',
@@ -232,6 +268,9 @@ export const locations = [
   },
   {
     slug: 'balch-springs',
+    metaTitle: 'Water Damage Restoration Balch Springs TX: Fire & Flood Help',
+    metaDescription:
+      'Water damage restoration and fire damage repair in Balch Springs, TX. DryState offers 24/7 emergency response, smoke cleanup and full restoration.',
     name: 'Balch Springs',
     county: 'Dallas County',
     tier: 'primary',
@@ -240,6 +279,9 @@ export const locations = [
   },
   {
     slug: 'rockwall',
+    metaTitle: 'Water Damage Restoration Rockwall TX: Storm & Flood Recovery',
+    metaDescription:
+      'Water damage restoration and storm damage repair in Rockwall, TX. DryState tarps roofs, removes water and restores homes with 24/7 emergency service.',
     name: 'Rockwall',
     county: 'Rockwall County',
     tier: 'primary',
@@ -248,6 +290,9 @@ export const locations = [
   },
   {
     slug: 'carrollton',
+    metaTitle: 'Water Damage Restoration Carrollton TX - Burst Pipes & Leaks',
+    metaDescription:
+      'Emergency water removal and water damage restoration in Carrollton, TX. DryState\'s certified team arrives fast to extract, dry and repair. Call 24/7.',
     name: 'Carrollton',
     county: 'Dallas, Denton & Collin Counties',
     tier: 'primary',
@@ -256,6 +301,9 @@ export const locations = [
   },
   {
     slug: 'farmers-branch',
+    metaTitle: 'Water Damage Restoration Farmers Branch TX | Home & Business',
+    metaDescription:
+      'Commercial and residential water damage restoration in Farmers Branch, TX. DryState limits downtime with fast extraction and drying. 24/7 response.',
     name: 'Farmers Branch',
     county: 'Dallas County',
     tier: 'primary',
@@ -264,6 +312,9 @@ export const locations = [
   },
   {
     slug: 'addison',
+    metaTitle: 'Water Damage Restoration Addison TX | Commercial & Home 24/7',
+    metaDescription:
+      'Water damage restoration, sewage cleanup and storm damage service in Addison, TX for homes and businesses. DryState\'s certified team responds 24/7.',
     name: 'Addison',
     county: 'Dallas County',
     tier: 'primary',
@@ -272,6 +323,9 @@ export const locations = [
   },
   {
     slug: 'duncanville',
+    metaTitle: '24 Hour Water Damage Restoration Duncanville TX | DryState',
+    metaDescription:
+      '24 hour water restoration, flood cleanup, storm repair and mold remediation in Duncanville, TX. DryState\'s local, IICRC certified crews arrive fast.',
     name: 'Duncanville',
     county: 'Dallas County',
     tier: 'primary',
@@ -280,6 +334,9 @@ export const locations = [
   },
   {
     slug: 'desoto',
+    metaTitle: 'Water Damage Restoration DeSoto TX | Flood Cleanup 24/7',
+    metaDescription:
+      'Water damage restoration and flood cleanup in DeSoto, TX. DryState removes water, dries structures and works with your insurer. Call 24/7 for help.',
     name: 'DeSoto',
     county: 'Dallas County',
     tier: 'primary',
@@ -288,6 +345,9 @@ export const locations = [
   },
   {
     slug: 'cedar-hill',
+    metaTitle: 'Water Damage Restoration Cedar Hill TX | Fire Damage Repair',
+    metaDescription:
+      'Water damage restoration and fire damage repair in Cedar Hill, TX. DryState handles extraction, smoke cleanup and rebuilds with 24/7 emergency service.',
     name: 'Cedar Hill',
     county: 'Dallas County',
     tier: 'primary',
@@ -296,6 +356,9 @@ export const locations = [
   },
   {
     slug: 'richland-hills',
+    metaTitle: 'Water Damage Restoration Richland Hills TX | 24/7 DryState',
+    metaDescription:
+      'Emergency restoration service in Richland Hills, TX for water leaks, floods and fire damage. DryState responds fast, day or night, with certified techs.',
     name: 'Richland Hills',
     county: 'Tarrant County',
     tier: 'primary',
@@ -304,6 +367,9 @@ export const locations = [
   },
   {
     slug: 'north-richland-hills',
+    metaTitle: 'Water Damage Restoration North Richland Hills TX | DryState',
+    metaDescription:
+      'Local restoration company in North Richland Hills for water, fire and flood damage. DryState offers 24/7 emergency service with IICRC certified crews.',
     name: 'North Richland Hills',
     county: 'Tarrant County',
     tier: 'primary',
@@ -312,6 +378,9 @@ export const locations = [
   },
   {
     slug: 'bedford',
+    metaTitle: 'Water Damage Restoration Bedford TX | 24/7 Local Experts',
+    metaDescription:
+      'Trusted restoration company in Bedford, TX. DryState provides 24/7 water damage restoration, drying and repairs, plus help with your insurance claim.',
     name: 'Bedford',
     county: 'Tarrant County',
     tier: 'primary',
@@ -320,6 +389,9 @@ export const locations = [
   },
   {
     slug: 'euless',
+    metaTitle: 'Water Damage Restoration Euless TX | Emergency Water Removal',
+    metaDescription:
+      'Emergency water removal and water damage restoration in Euless, TX. DryState\'s IICRC certified crews respond 24/7 to dry and restore your property.',
     name: 'Euless',
     county: 'Tarrant County',
     tier: 'primary',
@@ -328,6 +400,9 @@ export const locations = [
   },
   {
     slug: 'hurst',
+    metaTitle: 'Water Damage Restoration Hurst TX | Fire Damage Repair 24/7',
+    metaDescription:
+      'Water damage restoration and fire damage repair in Hurst, TX. DryState extracts water, removes smoke and soot, and restores homes. Call 24/7 for help.',
     name: 'Hurst',
     county: 'Tarrant County',
     tier: 'primary',
@@ -336,6 +411,9 @@ export const locations = [
   },
   {
     slug: 'haltom-city',
+    metaTitle: 'Water Damage Restoration Haltom City TX | 24/7 | DryState',
+    metaDescription:
+      'Fast flood cleanup and water damage restoration in Haltom City, TX. DryState offers 24/7 emergency restoration service with IICRC certified technicians.',
     name: 'Haltom City',
     county: 'Tarrant County',
     tier: 'primary',
@@ -344,6 +422,9 @@ export const locations = [
   },
   {
     slug: 'fort-worth',
+    metaTitle: 'Water Damage Restoration Fort Worth TX | 24/7 Flood Cleanup',
+    metaDescription:
+      'Emergency flood cleanup and water damage restoration in Fort Worth, TX. DryState\'s IICRC certified team arrives fast to extract, dry and restore. 24/7.',
     name: 'Fort Worth',
     county: 'Tarrant County',
     tier: 'primary',
@@ -354,6 +435,9 @@ export const locations = [
   // ---- Extended / growing communities ----
   {
     slug: 'coppell',
+    metaTitle: 'Water Damage Restoration Coppell TX | Commercial & Home 24/7',
+    metaDescription:
+      'Residential and commercial water damage restoration in Coppell, TX. DryState offers fast extraction, structural drying and repairs. Call 24/7 for help.',
     name: 'Coppell',
     county: 'Dallas County',
     tier: 'extended',
@@ -362,6 +446,9 @@ export const locations = [
   },
   {
     slug: 'grapevine',
+    metaTitle: 'Water Damage Restoration Grapevine TX | Storm Repair 24/7',
+    metaDescription:
+      'Burst pipe, flood or storm damage in Grapevine, TX? DryState provides 24/7 water damage restoration and storm repair with IICRC certified technicians.',
     name: 'Grapevine',
     county: 'Tarrant County',
     tier: 'extended',
@@ -370,6 +457,9 @@ export const locations = [
   },
   {
     slug: 'keller',
+    metaTitle: 'Water Damage Restoration Keller TX | Call Now for 24/7 Help',
+    metaDescription:
+      'Flooded home or fire loss in Keller, TX? DryState offers 24/7 water and fire damage restoration with IICRC certified techs and fast local response.',
     name: 'Keller',
     county: 'Tarrant County',
     tier: 'extended',
@@ -378,6 +468,9 @@ export const locations = [
   },
   {
     slug: 'southlake',
+    metaTitle: 'Water Damage Restoration Southlake TX | Emergency Removal',
+    metaDescription:
+      'Emergency water removal, water damage restoration and mold remediation in Southlake, TX. DryState responds 24/7 to protect your home and belongings.',
     name: 'Southlake',
     county: 'Tarrant County',
     tier: 'extended',
@@ -386,6 +479,9 @@ export const locations = [
   },
   {
     slug: 'colleyville',
+    metaTitle: 'Water Damage Restoration Colleyville TX, Request Help Today',
+    metaDescription:
+      'Water damage restoration and flood cleanup in Colleyville, TX. DryState extracts water, dries structures and helps with insurance claims. Call 24/7.',
     name: 'Colleyville',
     county: 'Tarrant County',
     tier: 'extended',
@@ -394,6 +490,9 @@ export const locations = [
   },
   {
     slug: 'lewisville',
+    metaTitle: 'Mold & Water Damage Restoration Lewisville TX | DryState',
+    metaDescription:
+      'Mold restoration and water damage cleanup in Lewisville, TX. DryState finds hidden moisture, removes mold safely and dries your property. Call 24/7.',
     name: 'Lewisville',
     county: 'Denton County',
     tier: 'extended',

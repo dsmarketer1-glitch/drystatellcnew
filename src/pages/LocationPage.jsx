@@ -4,6 +4,7 @@ import Footer from '../components/Footer';
 import PinsSection from '../components/PinsSection';
 import TrustBar from '../components/TrustBar';
 import { getCity, getCommunity, PHONE, PHONE_HREF } from '../data/locations';
+import useSeo from '../hooks/useSeo';
 
 const SERVICES = [
   { title: 'Water Damage', desc: 'Extraction, drying, and full water restoration.', icon: 'water_drop', path: '/services/water-damage' },
@@ -43,6 +44,22 @@ const LocationPage = () => {
     return () => observer.disconnect();
     // Re-run when the location changes so new sections animate in
   }, [citySlug, communitySlug]);
+
+  // SEO — hook must run before the early returns below (Rules of Hooks).
+  // City pages use the per-city meta from locations.js; community sub-pages
+  // and any city without custom meta fall back to a generated, on-brand value.
+  const seoTitle = city
+    ? community
+      ? `Water Damage Restoration ${community.name}, ${city.name} TX | DryState`
+      : city.metaTitle || `Water Damage Restoration ${city.name} TX | DryState`
+    : undefined;
+  const seoDescription = city
+    ? community
+      ? `DryState provides 24/7 water, fire and storm damage restoration in ${community.name}, ${city.name}, TX. IICRC certified crews with fast local response.`
+      : city.metaDescription ||
+        `DryState provides 24/7 water, fire, storm and mold damage restoration in ${city.name}, TX. IICRC certified crews with fast local response.`
+    : undefined;
+  useSeo({ title: seoTitle, description: seoDescription });
 
   // Unknown slug -> send back home
   if (!city) return <Navigate to="/" replace />;

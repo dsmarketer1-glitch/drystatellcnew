@@ -4,6 +4,7 @@ import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
 import Testimonials from '../components/Testimonials';
 import { getCity, locations } from '../data/locations';
+import useSeo from '../hooks/useSeo';
 
 // Renders a city name as a link to its dedicated page when one exists,
 // otherwise as plain text.
@@ -31,6 +32,11 @@ const CityItem = ({ city, dotClass }) => {
 };
 
 const AreasWeServe = () => {
+  useSeo({
+    title: 'Water & Fire Restoration Service Areas in DFW | DryState LLC',
+    description:
+      'DryState provides 24/7 water, fire, storm, and mold damage restoration across Dallas, Fort Worth, and nearby DFW cities with a 60-minute response.',
+  });
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,

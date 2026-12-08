@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Emergency Water Removal Dallas | Water Extraction DFW 24/7",
+  metaDescription:
+    "Emergency water removal and water extraction in Dallas and across DFW. DryState pumps out standing water fast to prevent mold and further damage. 24/7.",
   title: "Professional Water Removal",
   heroDesc: "Immediate extraction of standing water from your property. We arrive in 60 minutes or less with truck-mounted vacuum systems to prevent structural decay.",
   heroChecklist: [

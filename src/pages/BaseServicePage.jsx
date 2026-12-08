@@ -6,11 +6,13 @@ import SecondaryCTA from '../components/SecondaryCTA';
 import ServicePageCTA from '../components/ServicePageCTA';
 import PinsSection from '../components/PinsSection';
 import Footer from '../components/Footer';
+import useSeo from '../hooks/useSeo';
 
 function BaseServicePage({ content }) {
   const location = useLocation();
   // The last path segment matches the service slug (e.g. /services/water-damage).
   const serviceSlug = content.slug || location.pathname.split('/').filter(Boolean).pop();
+  useSeo({ title: content.metaTitle, description: content.metaDescription });
   useEffect(() => {
     const observerOptions = {
       threshold: 0.1,

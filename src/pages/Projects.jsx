@@ -3,9 +3,15 @@ import Footer from '../components/Footer';
 import TrustBar from '../components/TrustBar';
 import PinCard from '../components/PinCard';
 import { fetchPublicPins } from '../lib/pinsApi';
+import useSeo from '../hooks/useSeo';
 
 // Master proof-of-work gallery: every published job across all services & cities.
 const Projects = () => {
+  useSeo({
+    title: 'Water & Fire Damage Restoration Projects in DFW | DryState',
+    description:
+      'Completed water, fire, storm, and mold damage restoration projects by DryState across DFW, showing real results for homes and local Texas businesses.',
+  });
   const [pins, setPins] = useState([]);
   const [loaded, setLoaded] = useState(false);
 

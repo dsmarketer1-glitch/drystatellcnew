@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Water Damage Restoration DFW | 24 Hour Service | DryState",
+  metaDescription:
+    "24 hour water damage restoration service across Dallas-Fort Worth. DryState extracts water, dries structures and restores homes and businesses fast.",
   title: "Water Damage Restoration",
   eyebrow: "24/7 EMERGENCY WATER DAMAGE RESPONSE",
   heroTitle: "Water Damage Restoration in Richland Hills & Dallas–Fort Worth",

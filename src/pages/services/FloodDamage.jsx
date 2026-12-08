@@ -2,6 +2,9 @@ import React from 'react';
 import BaseServicePage from '../BaseServicePage';
 
 const content = {
+  metaTitle: "Flood Damage Cleanup DFW | Flood Restoration Dallas TX 24/7",
+  metaDescription:
+    "Flood damage cleanup and flood restoration in Dallas TX and DFW. DryState pumps out water, sanitizes, dries and rebuilds with 24/7 emergency response.",
   title: "Flood Damage Restoration",
   heroDesc: "Rapid response to basement flooding and heavy water intrusion. We arrive in 60 minutes or less to extract water and protect your structural integrity.",
   heroChecklist: [
